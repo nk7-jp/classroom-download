@@ -82,7 +82,7 @@ async function handleDownload(msg) {
   // どうしても特定できないときは、Drive で開いて手動で保存してもらう
   const au = encodeURIComponent(msg.authuser ?? "0");
   await chrome.tabs.create({ url: `https://drive.google.com/file/d/${msg.id}/view?authuser=${au}` });
-  return { ok: false, error: "自動で保存できなかったため、新しいタブで開きました" };
+  return { ok: false, error: chrome.i18n.getMessage("toastOpenedInNewTab") };
 }
 
 chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {

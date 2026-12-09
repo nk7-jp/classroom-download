@@ -35,6 +35,9 @@
     return m2 ? decodeURIComponent(m2[1]) : "0";
   }
 
+  // 表示する文字は _locales/<言語>/messages.json にある（Chrome の言語で自動的に切り替わる）
+  const t = (key, ...subs) => chrome.i18n.getMessage(key, subs);
+
   const norm = (s) => (s || "").replace(/\s+/g, " ").trim();
 
   let toastTimer;
@@ -53,16 +56,16 @@
 
   function download(target, href) {
     if (!target) {
-      toast("ファイルを特定できませんでした");
+      toast(t("toastNoTarget"));
       return;
     }
     chrome.runtime.sendMessage(
       { type: "cdl-download", kind: target.kind, id: target.id, authuser: getAuthuser(href) },
       (res) => {
         if (chrome.runtime.lastError || !res?.ok) {
-          toast("ダウンロードに失敗しました: " + (res?.error || chrome.runtime.lastError?.message || ""));
+          toast(t("toastFailed", res?.error || chrome.runtime.lastError?.message || ""));
         } else {
-          toast("ダウンロードを開始しました");
+          toast(t("toastStarted"));
         }
       }
     );
@@ -104,7 +107,7 @@
   layer.id = "cdl-layer";
   const inlineBtns = new Map(); // id -> button
 
-  const floatBtn = makeBtn("", "⬇ ダウンロード", "表示中のファイルをダウンロード");
+  const floatBtn = makeBtn("", t("floatButtonLabel"), t("floatButtonTitle"));
   floatBtn.id = "cdl-float-btn";
 
   function ensureLayer() {
@@ -190,7 +193,7 @@
       seen.add(id);
       let b = inlineBtns.get(id);
       if (!b) {
-        b = makeBtn("cdl-inline-btn", "⬇", "このファイルをダウンロード");
+        b = makeBtn("cdl-inline-btn", "⬇", t("inlineButtonTitle"));
         b.addEventListener("click", (e) => {
           e.preventDefault();
           e.stopPropagation();

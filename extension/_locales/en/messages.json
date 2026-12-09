@@ -1,0 +1,44 @@
+{
+  "extName": {
+    "message": "File Download for Google Classroom",
+    "description": "Extension name (keep the product name in English)"
+  },
+  "extDescription": {
+    "message": "One-click download for files shared in Google Classroom (PDF, Word and more).",
+    "description": "Store / chrome://extensions short description. Max 132 characters."
+  },
+  "toastNoTarget": {
+    "message": "Couldn't identify the file",
+    "description": "Toast when the clicked attachment can't be identified"
+  },
+  "toastFailed": {
+    "message": "Download failed: $ERROR$",
+    "description": "Toast when a download fails. $ERROR$ is the error detail",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "NETWORK_FAILED"
+      }
+    }
+  },
+  "toastStarted": {
+    "message": "Download started",
+    "description": "Toast after a download starts"
+  },
+  "toastOpenedInNewTab": {
+    "message": "Couldn't save automatically, so the file was opened in a new tab",
+    "description": "Error detail when the file is opened in Drive instead of saved"
+  },
+  "floatButtonLabel": {
+    "message": "⬇ Download",
+    "description": "Button shown on top of the file preview"
+  },
+  "floatButtonTitle": {
+    "message": "Download the file being previewed",
+    "description": "Tooltip of the preview button"
+  },
+  "inlineButtonTitle": {
+    "message": "Download this file",
+    "description": "Tooltip of the small button next to each attachment"
+  }
+}
