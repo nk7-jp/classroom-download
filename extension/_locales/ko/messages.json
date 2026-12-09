@@ -1,0 +1,44 @@
+{
+  "extName": {
+    "message": "Google Classroom 파일 다운로드",
+    "description": "Extension name shown in Chrome and the Web Store. Max 75 characters."
+  },
+  "extDescription": {
+    "message": "Google Classroom에 공유된 파일(PDF, Word 등)을 클릭 한 번으로 저장합니다.",
+    "description": "Store / chrome://extensions short description. Max 132 characters."
+  },
+  "toastNoTarget": {
+    "message": "파일을 확인할 수 없습니다",
+    "description": "Toast when the clicked attachment can't be identified"
+  },
+  "toastFailed": {
+    "message": "다운로드에 실패했습니다: $ERROR$",
+    "description": "Toast when a download fails. $ERROR$ is the error detail",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "NETWORK_FAILED"
+      }
+    }
+  },
+  "toastStarted": {
+    "message": "다운로드를 시작했습니다",
+    "description": "Toast after a download starts"
+  },
+  "toastOpenedInNewTab": {
+    "message": "자동으로 저장할 수 없어 새 탭에서 열었습니다",
+    "description": "Error detail when the file is opened in Drive instead of saved"
+  },
+  "floatButtonLabel": {
+    "message": "⬇ 다운로드",
+    "description": "Button shown on top of the file preview"
+  },
+  "floatButtonTitle": {
+    "message": "미리 보기 중인 파일 다운로드",
+    "description": "Tooltip of the preview button"
+  },
+  "inlineButtonTitle": {
+    "message": "이 파일 다운로드",
+    "description": "Tooltip of the small button next to each attachment"
+  }
+}

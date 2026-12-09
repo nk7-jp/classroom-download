@@ -1,0 +1,44 @@
+{
+  "extName": {
+    "message": "Google Classroom ファイルダウンロード",
+    "description": "Extension name shown in Chrome and the Web Store. Max 75 characters."
+  },
+  "extDescription": {
+    "message": "Google Classroom の配布資料（PDF・Word など）をワンクリックで保存。",
+    "description": "Store / chrome://extensions short description. Max 132 characters."
+  },
+  "toastNoTarget": {
+    "message": "ファイルを特定できませんでした",
+    "description": "Toast when the clicked attachment can't be identified"
+  },
+  "toastFailed": {
+    "message": "ダウンロードに失敗しました: $ERROR$",
+    "description": "Toast when a download fails. $ERROR$ is the error detail",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "NETWORK_FAILED"
+      }
+    }
+  },
+  "toastStarted": {
+    "message": "ダウンロードを開始しました",
+    "description": "Toast after a download starts"
+  },
+  "toastOpenedInNewTab": {
+    "message": "自動で保存できなかったため、新しいタブで開きました",
+    "description": "Error detail when the file is opened in Drive instead of saved"
+  },
+  "floatButtonLabel": {
+    "message": "⬇ ダウンロード",
+    "description": "Button shown on top of the file preview"
+  },
+  "floatButtonTitle": {
+    "message": "表示中のファイルをダウンロード",
+    "description": "Tooltip of the preview button"
+  },
+  "inlineButtonTitle": {
+    "message": "このファイルをダウンロード",
+    "description": "Tooltip of the small button next to each attachment"
+  }
+}
