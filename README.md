@@ -25,7 +25,7 @@ store/
 
 - 文字を直す・足すときは、9言語（ja, en, zh_CN, zh_TW, ko, es, fr, de, pt_BR）すべての `messages.json` に同じキーを入れる
 - コードからは `chrome.i18n.getMessage("キー")` で読む。manifest.json では `__MSG_キー__`
-- 拡張の名前と短い説明は `extName`・`extDescription`（短い説明は132文字まで）
+- 拡張の名前と短い説明は `extName`・`extDescription`（名前は75文字、短い説明は132文字まで）
 - ストアの「詳しい説明」は `store/listing.md` を見て、ダッシュボードで言語ごとに貼る
 
 ## 更新のしかた

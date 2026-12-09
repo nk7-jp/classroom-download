@@ -1,12 +1,12 @@
 # Chrome ウェブストアの掲載文（言語別）
 
-拡張機能の名前と短い説明は `extension/_locales/<言語>/messages.json`（`extName`・`extDescription`）から自動で入ります。ストアのダッシュボードで手で入れるのは下の「詳しい説明」だけです。
+拡張機能の名前と短い説明は言語ごとに `extension/_locales/<言語>/messages.json`（`extName`・`extDescription`）から自動で入ります。ストアのダッシュボードで手で入れるのは下の「詳しい説明」だけです。
 
 入れ方：[デベロッパー ダッシュボード](https://chrome.google.com/webstore/devconsole) → この拡張 →「ストアの掲載情報」→ 右上の言語のプルダウンで言語を選び、「説明」に貼り付けて保存。言語ごとに繰り返します。
 
 ## 日本語（`ja`）
 
-- 名前：File Download for Google Classroom
+- 名前：Google Classroom ファイルダウンロード
 - 短い説明：Google Classroom の配布資料（PDF・Word など）をワンクリックで保存。
 
 詳しい説明：
@@ -64,7 +64,7 @@ This is an unofficial tool made by an individual and is not affiliated with Goog
 
 ## 中文（简体）（`zh_CN`）
 
-- 名前：File Download for Google Classroom
+- 名前：Google Classroom 文件下载
 - 短い説明：一键保存 Google Classroom 中分享的文件（PDF、Word 等）。
 
 詳しい説明：
@@ -93,7 +93,7 @@ This is an unofficial tool made by an individual and is not affiliated with Goog
 
 ## 中文（繁體）（`zh_TW`）
 
-- 名前：File Download for Google Classroom
+- 名前：Google Classroom 檔案下載
 - 短い説明：一鍵儲存 Google Classroom 中分享的檔案（PDF、Word 等）。
 
 詳しい説明：
@@ -122,7 +122,7 @@ This is an unofficial tool made by an individual and is not affiliated with Goog
 
 ## 한국어（`ko`）
 
-- 名前：File Download for Google Classroom
+- 名前：Google Classroom 파일 다운로드
 - 短い説明：Google Classroom에 공유된 파일(PDF, Word 등)을 클릭 한 번으로 저장합니다.
 
 詳しい説明：
@@ -151,7 +151,7 @@ Google Classroom에 공유된 파일을 클릭 한 번으로 저장하세요.
 
 ## Español（`es`）
 
-- 名前：File Download for Google Classroom
+- 名前：Descarga de archivos para Google Classroom
 - 短い説明：Descarga con un clic los archivos compartidos en Google Classroom (PDF, Word y más).
 
 詳しい説明：
@@ -180,7 +180,7 @@ Es una herramienta no oficial creada por un particular y no está afiliada a Goo
 
 ## Français（`fr`）
 
-- 名前：File Download for Google Classroom
+- 名前：Téléchargement de fichiers pour Google Classroom
 - 短い説明：Téléchargez en un clic les fichiers partagés dans Google Classroom (PDF, Word, etc.).
 
 詳しい説明：
@@ -209,7 +209,7 @@ Il s'agit d'un outil non officiel créé par un particulier, sans lien avec Goog
 
 ## Deutsch（`de`）
 
-- 名前：File Download for Google Classroom
+- 名前：Datei-Download für Google Classroom
 - 短い説明：Dateien aus Google Classroom (PDF, Word usw.) mit einem Klick herunterladen.
 
 詳しい説明：
@@ -238,7 +238,7 @@ Dies ist ein inoffizielles Tool einer Privatperson und steht in keiner Verbindun
 
 ## Português (Brasil)（`pt_BR`）
 
-- 名前：File Download for Google Classroom
+- 名前：Download de arquivos para Google Classroom
 - 短い説明：Baixe com um clique os arquivos compartilhados no Google Classroom (PDF, Word e mais).
 
 詳しい説明：

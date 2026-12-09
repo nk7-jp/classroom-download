@@ -1,7 +1,7 @@
 {
   "extName": {
-    "message": "File Download for Google Classroom",
-    "description": "Extension name (keep the product name in English)"
+    "message": "Google Classroom ファイルダウンロード",
+    "description": "Extension name shown in Chrome and the Web Store. Max 75 characters."
   },
   "extDescription": {
     "message": "Google Classroom の配布資料（PDF・Word など）をワンクリックで保存。",
